@@ -3893,6 +3893,176 @@
         "resistance": 8
       },
       "systems": {}
+    },
+    {
+      "id": "E-20261201-01",
+      "date": "2026-12-01",
+      "domain": "economy",
+      "title": "Oil jumps about 5% (Brent ~$94.8, WTI $86.4) as tankers hit mines in Hormuz and Houthis fire at Riyadh; US stocks still close higher (S&P 7,404)",
+      "sources": [
+        "CNBC",
+        "Investing.com"
+      ],
+      "url": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
+      "omen": {
+        "chaos": 5,
+        "polarization": 2,
+        "economic": 5
+      },
+      "clio": {
+        "precedent": "1987-88 Tanker War",
+        "precedent_match": 6,
+        "resistance": 4
+      },
+      "systems": {
+        "S-HORMUZ": 2,
+        "S-INFLATION": 1
+      }
+    },
+    {
+      "id": "E-20261201-02",
+      "date": "2026-12-01",
+      "domain": "foreign",
+      "title": "Houthis fire cruise missiles and drones toward Riyadh; gas plant hit in Khamis Mushait; Saudi-led coalition strikes Ras Isa port",
+      "sources": [
+        "CNBC",
+        "Gulf News"
+      ],
+      "url": "https://gulfnews.com/world/mena/middle-east-conflict-saudi-arabia-reports-houthi-drone-attack-on-gas-plant-as-oil-prices-edge-higher-1.500766886",
+      "omen": {
+        "chaos": 6,
+        "polarization": 1,
+        "economic": 4
+      },
+      "clio": {
+        "precedent": "2019 Abqaiq attack on Saudi oil",
+        "precedent_match": 5,
+        "resistance": 5
+      },
+      "systems": {
+        "S-HORMUZ": 1
+      }
+    },
+    {
+      "id": "E-20261201-03",
+      "date": "2026-12-01",
+      "domain": "politics",
+      "title": "Republican Cheokas wins Georgia HD-151 runoff; Democrats left with a slim House majority (92 per Capitol Beat) with court challenges pending on two seats",
+      "sources": [
+        "AJC",
+        "Capitol Beat"
+      ],
+      "url": "https://www.ajc.com/politics/2026/12/gop-wins-last-georgia-legislative-election/",
+      "omen": {
+        "chaos": 1,
+        "polarization": 3,
+        "economic": 1
+      },
+      "clio": {
+        "precedent": "2018 Georgia legislative recounts",
+        "precedent_match": 3,
+        "resistance": 7
+      },
+      "systems": {}
+    },
+    {
+      "id": "E-20261201-04",
+      "date": "2026-12-01",
+      "domain": "politics",
+      "title": "Nvidia CEO Huang meets House members in closed sessions; White House says Lutnick will testify to Senate Banking at a rescheduled date",
+      "sources": [
+        "Reuters",
+        "NBC News",
+        "AP"
+      ],
+      "url": "https://www.nbcnews.com/politics/congress/commerce-secretary-howard-lutnick-testify-pressure-nvidia-scandal-rcna609093",
+      "omen": {
+        "chaos": 2,
+        "polarization": 4,
+        "economic": 3
+      },
+      "clio": {
+        "precedent": "2018 Zuckerberg congressional testimony",
+        "precedent_match": 4,
+        "resistance": 6
+      },
+      "systems": {
+        "S-OVERSIGHT": 1
+      }
+    },
+    {
+      "id": "E-20261202-01",
+      "date": "2026-12-02",
+      "domain": "politics",
+      "title": "Warren Buffett dies at 96 (AP, Reuters, BBC); House passes bill to force release of more Epstein files by wide margin",
+      "sources": [
+        "AP",
+        "Reuters",
+        "BBC",
+        "PBS NewsHour"
+      ],
+      "url": "https://www.pbs.org/newshour/nation/warren-buffett-billionaire-philanthropist-and-longtime-head-of-berkshire-ha",
+      "omen": {
+        "chaos": 2,
+        "polarization": 3,
+        "economic": 2
+      },
+      "clio": {
+        "precedent": "2025 Epstein discharge petition",
+        "precedent_match": 6,
+        "resistance": 5
+      },
+      "systems": {
+        "S-OVERSIGHT": 1
+      }
+    },
+    {
+      "id": "E-20261202-02",
+      "date": "2026-12-02",
+      "domain": "foreign",
+      "title": "Major Russian strike on Kyiv kills 5, injures 50+; Kharkiv bus station strike kills 6; Poland asks NATO to consider intercepting missiles before they land",
+      "sources": [
+        "AP",
+        "BBC",
+        "Reuters"
+      ],
+      "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo",
+      "omen": {
+        "chaos": 5,
+        "polarization": 1,
+        "economic": 1
+      },
+      "clio": {
+        "precedent": "2022-24 Russian missile campaigns",
+        "precedent_match": 8,
+        "resistance": 8
+      },
+      "systems": {
+        "S-UKRAINE": 1
+      }
+    },
+    {
+      "id": "E-20261202-03",
+      "date": "2026-12-02",
+      "domain": "politics",
+      "title": "Supreme Court hears arguments on state AR-15 bans",
+      "sources": [
+        "AP",
+        "PBS NewsHour",
+        "C-SPAN"
+      ],
+      "url": "https://www.pbs.org/newshour/politics/listen-live-supreme-court-weighs-arguments-on-whether-ar-15-bans",
+      "omen": {
+        "chaos": 1,
+        "polarization": 5,
+        "economic": 1
+      },
+      "clio": {
+        "precedent": "2022 Bruen decision",
+        "precedent_match": 7,
+        "resistance": 7
+      },
+      "systems": {}
     }
   ]
 }
