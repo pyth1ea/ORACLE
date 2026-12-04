@@ -4063,6 +4063,130 @@
         "resistance": 7
       },
       "systems": {}
+    },
+    {
+      "id": "E-20261203-01",
+      "date": "2026-12-03",
+      "domain": "politics",
+      "title": "Nvidia CEO Huang grilled in public Senate hearing over chip diversion to China and personal affairs; senators subpoena Nvidia's board",
+      "sources": [
+        "AP",
+        "NPR",
+        "PBS NewsHour",
+        "Reuters"
+      ],
+      "url": "https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony",
+      "omen": {
+        "chaos": 2,
+        "polarization": 3,
+        "economic": 3
+      },
+      "clio": {
+        "precedent": "2018 Zuckerberg Senate testimony",
+        "precedent_match": 6,
+        "resistance": 6
+      },
+      "systems": {
+        "S-OVERSIGHT": 1
+      }
+    },
+    {
+      "id": "E-20261203-02",
+      "date": "2026-12-03",
+      "domain": "foreign",
+      "title": "Syria's navy chief and three officers killed at a Saudi base; AP/Reuters cite a Houthi strike, Saudi and Syrian governments say a training accident",
+      "sources": [
+        "AP",
+        "Reuters",
+        "BBC"
+      ],
+      "url": "https://www.nbcnews.com/world/saudi-arabia/navy-commander-4-syrian-officers-killed-houthi-attack-saudi-arabia-off-rcna612676",
+      "omen": {
+        "chaos": 5,
+        "polarization": 1,
+        "economic": 2
+      },
+      "clio": {
+        "precedent": "2022 Houthi strikes on Abu Dhabi",
+        "precedent_match": 5,
+        "resistance": 5
+      },
+      "systems": {
+        "S-HORMUZ": 1
+      }
+    },
+    {
+      "id": "E-20261203-03",
+      "date": "2026-12-03",
+      "domain": "economy",
+      "title": "US jobless claims fall to 181,000, lowest since 1969; Challenger November job cuts jump to 75,321",
+      "sources": [
+        "AP",
+        "PBS NewsHour",
+        "Axios"
+      ],
+      "url": "https://www.axios.com/2026/12/03/jobless-claims-unemployment-benefits-ism",
+      "omen": {
+        "chaos": 1,
+        "polarization": 1,
+        "economic": 3
+      },
+      "clio": {
+        "precedent": "2022 tight labor market",
+        "precedent_match": 6,
+        "resistance": 6
+      },
+      "systems": {
+        "S-FEDDEC": -1,
+        "S-GROWTH": -1
+      }
+    },
+    {
+      "id": "E-20261203-04",
+      "date": "2026-12-03",
+      "domain": "foreign",
+      "title": "Russian missiles and drones overwhelm Kyiv air defences, hit a shopping centre and kill at least 5 civilians",
+      "sources": [
+        "BBC",
+        "AP"
+      ],
+      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
+      "omen": {
+        "chaos": 5,
+        "polarization": 1,
+        "economic": 1
+      },
+      "clio": {
+        "precedent": "2022-23 Russian winter strike campaign",
+        "precedent_match": 8,
+        "resistance": 7
+      },
+      "systems": {
+        "S-UKRAINE": 1
+      }
+    },
+    {
+      "id": "E-20261203-05",
+      "date": "2026-12-03",
+      "domain": "economy",
+      "title": "Crypto market value falls below $2 trillion after big-tech encryption warning",
+      "sources": [
+        "Reuters"
+      ],
+      "url": "https://www.reuters.com/markets/",
+      "omen": {
+        "chaos": 3,
+        "polarization": 1,
+        "economic": 3
+      },
+      "clio": {
+        "precedent": "2022 crypto selloff",
+        "precedent_match": 5,
+        "resistance": 6
+      },
+      "systems": {
+        "S-GROWTH": 1
+      }
     }
   ]
 }
