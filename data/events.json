@@ -4187,6 +4187,208 @@
       "systems": {
         "S-GROWTH": 1
       }
+    },
+    {
+      "id": "E-20261204-01",
+      "date": "2026-12-04",
+      "domain": "economy",
+      "title": "November payrolls fall 6,000 (consensus +86k); unemployment 4.0%; Sep/Oct revised down 78k",
+      "sources": [
+        "BLS",
+        "Morningstar",
+        "Deseret News"
+      ],
+      "url": "https://www.morningstar.com/economy/november-us-jobs-report-6000-fall-payrolls-sharply-below-forecasts",
+      "omen": {
+        "chaos": 3,
+        "polarization": 2,
+        "economic": 5
+      },
+      "clio": {
+        "precedent": "2025 summer payroll revisions and weak prints",
+        "precedent_match": 5,
+        "resistance": 6
+      },
+      "systems": {
+        "S-GROWTH": 1,
+        "S-FEDDEC": -1
+      }
+    },
+    {
+      "id": "E-20261204-02",
+      "date": "2026-12-04",
+      "domain": "economy",
+      "title": "S&P 500 falls 1.47% and Nasdaq 2.4% as Nvidia drops 7.8% on report OpenAI revenue trails plan",
+      "sources": [
+        "Yahoo Finance",
+        "WSJ",
+        "Reuters"
+      ],
+      "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html",
+      "omen": {
+        "chaos": 3,
+        "polarization": 1,
+        "economic": 4
+      },
+      "clio": {
+        "precedent": "2026-11-20 AI valuation selloff",
+        "precedent_match": 6,
+        "resistance": 6
+      },
+      "systems": {
+        "S-GROWTH": 1
+      }
+    },
+    {
+      "id": "E-20261205-01",
+      "date": "2026-12-05",
+      "domain": "foreign",
+      "title": "Houthi attack hits Faisaliah Tower in Riyadh; tankers hit by projectiles and mines near Fujairah and Hormuz",
+      "sources": [
+        "AP",
+        "PBS NewsHour",
+        "UKMTO",
+        "Gulf News"
+      ],
+      "url": "https://www.pbs.org/newshour/world/skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis",
+      "omen": {
+        "chaos": 6,
+        "polarization": 2,
+        "economic": 4
+      },
+      "clio": {
+        "precedent": "1987-88 Tanker War",
+        "precedent_match": 6,
+        "resistance": 5
+      },
+      "systems": {
+        "S-HORMUZ": 2,
+        "S-INFLATION": 1
+      }
+    },
+    {
+      "id": "E-20261204-03",
+      "date": "2026-12-04",
+      "domain": "foreign",
+      "title": "US F-16 crashes near Hormuz after incorrect targeting by another US aircraft during Iranian drone and missile threats",
+      "sources": [
+        "PBS NewsHour",
+        "Reuters",
+        "CENTCOM"
+      ],
+      "url": "https://www.pbs.org/newshour/world/f-16-crashed-near-strait-of-hormuz-after-incorrect-targeting-by",
+      "omen": {
+        "chaos": 5,
+        "polarization": 2,
+        "economic": 2
+      },
+      "clio": {
+        "precedent": "1988 USS Vincennes incident",
+        "precedent_match": 4,
+        "resistance": 6
+      },
+      "systems": {
+        "S-HORMUZ": 1
+      }
+    },
+    {
+      "id": "E-20261206-01",
+      "date": "2026-12-06",
+      "domain": "foreign",
+      "title": "Israeli strike kills Hamas military chief Nafez Sabih in Gaza City",
+      "sources": [
+        "AP",
+        "NPR",
+        "Reuters",
+        "PBS NewsHour"
+      ],
+      "url": "https://thehill.com/policy/international/6262365-idf-kills-hamas-commander-sabih/",
+      "omen": {
+        "chaos": 5,
+        "polarization": 2,
+        "economic": 1
+      },
+      "clio": {
+        "precedent": "2024 killing of Hamas leaders during Gaza war",
+        "precedent_match": 5,
+        "resistance": 5
+      },
+      "systems": {}
+    },
+    {
+      "id": "E-20261206-02",
+      "date": "2026-12-06",
+      "domain": "politics",
+      "title": "Senate Democratic leader Schumer says he will not seek reelection in 2028",
+      "sources": [
+        "AP",
+        "Reuters",
+        "Axios",
+        "NPR",
+        "PBS NewsHour",
+        "Fox News"
+      ],
+      "url": "https://www.pbs.org/newshour/politics/senate-democratic-leader-chuck-schumer-w",
+      "omen": {
+        "chaos": 1,
+        "polarization": 4,
+        "economic": 1
+      },
+      "clio": {
+        "precedent": "2016 Harry Reid retirement announcement",
+        "precedent_match": 6,
+        "resistance": 8
+      },
+      "systems": {}
+    },
+    {
+      "id": "E-20261206-03",
+      "date": "2026-12-06",
+      "domain": "politics",
+      "title": "FBI reported investigating Alice Huang for foreign-agent violations amid Nvidia chip-export probe",
+      "sources": [
+        "CBS News",
+        "Reuters",
+        "Fox News"
+      ],
+      "url": "https://www.foxnews.com/politics/jensen-huangs-affair-ignited-dc-firestorm-who-chinese-exec-heart-nvidia",
+      "omen": {
+        "chaos": 2,
+        "polarization": 4,
+        "economic": 2
+      },
+      "clio": {
+        "precedent": "2018 ZTE export-control probe",
+        "precedent_match": 4,
+        "resistance": 7
+      },
+      "systems": {
+        "S-OVERSIGHT": 1
+      }
+    },
+    {
+      "id": "E-20261206-04",
+      "date": "2026-12-06",
+      "domain": "economy",
+      "title": "Trump demands immediate major Fed rate cut, says 'no real inflation', days before expected hike",
+      "sources": [
+        "The Hill",
+        "AP"
+      ],
+      "url": "https://thehill.com/homenews/administration/6262598-trump-blames-fed-housing-market/",
+      "omen": {
+        "chaos": 2,
+        "polarization": 5,
+        "economic": 3
+      },
+      "clio": {
+        "precedent": "1970s Nixon pressure on Fed chair Burns",
+        "precedent_match": 5,
+        "resistance": 7
+      },
+      "systems": {
+        "S-FEDDEC": -1
+      }
     }
   ]
 }
