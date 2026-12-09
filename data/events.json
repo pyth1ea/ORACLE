@@ -4389,6 +4389,240 @@
       "systems": {
         "S-FEDDEC": -1
       }
+    },
+    {
+      "id": "E-20261208-01",
+      "date": "2026-12-08",
+      "domain": "foreign",
+      "title": "Far-right AfD takes over a German state government (Saxony-Anhalt), a first since 1945",
+      "sources": [
+        "AP",
+        "Axios",
+        "BBC"
+      ],
+      "url": "https://www.axios.com/2026/12/08/germany-afd-far-right-saxony-anhalt-nazi-era",
+      "omen": {
+        "chaos": 3,
+        "polarization": 4,
+        "economic": 1
+      },
+      "clio": {
+        "precedent": "1933 Nazi entry into state governments (loose)",
+        "precedent_match": 3,
+        "resistance": 7
+      },
+      "systems": {}
+    },
+    {
+      "id": "E-20261208-02",
+      "date": "2026-12-08",
+      "domain": "politics",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if government shuts down",
+      "sources": [
+        "BBC"
+      ],
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
+      "omen": {
+        "chaos": 3,
+        "polarization": 5,
+        "economic": 2
+      },
+      "clio": {
+        "precedent": "2013 shutdown furloughs and 2018-19 shutdown leverage",
+        "precedent_match": 4,
+        "resistance": 6
+      },
+      "systems": {
+        "S-FUNDING": 1,
+        "S-UKRAINE": 1
+      }
+    },
+    {
+      "id": "E-20261208-03",
+      "date": "2026-12-08",
+      "domain": "politics",
+      "title": "House and Senate Republicans split over stopgap (House to Mar 19, Senate larger package) days before Dec 11 deadline",
+      "sources": [
+        "AP",
+        "Reuters",
+        "PBS NewsHour",
+        "The Hill"
+      ],
+      "url": "https://www.pbs.org/newshour/show/house-and-senate-republicans-at-odds-over-how-to-avoid-government-shutdown",
+      "omen": {
+        "chaos": 3,
+        "polarization": 5,
+        "economic": 3
+      },
+      "clio": {
+        "precedent": "2018 December stopgap standoff",
+        "precedent_match": 5,
+        "resistance": 6
+      },
+      "systems": {
+        "S-FUNDING": 1
+      }
+    },
+    {
+      "id": "E-20261208-04",
+      "date": "2026-12-08",
+      "domain": "politics",
+      "title": "Supreme Court hears RNC appeal on Arizona proof-of-citizenship voter registration and roll purges",
+      "sources": [
+        "AP",
+        "PBS NewsHour",
+        "Axios"
+      ],
+      "url": "https://www.pbs.org/newshour/politics/listen-supreme-court-hears-rnc-appeal-over-arizona-citizenship-proof-",
+      "omen": {
+        "chaos": 2,
+        "polarization": 5,
+        "economic": 1
+      },
+      "clio": {
+        "precedent": "2013 Arizona v. Inter Tribal Council",
+        "precedent_match": 6,
+        "resistance": 8
+      },
+      "systems": {}
+    },
+    {
+      "id": "E-20261208-05",
+      "date": "2026-12-08",
+      "domain": "politics",
+      "title": "Supreme Court weighs third-country deportations and due process",
+      "sources": [
+        "AP",
+        "Reuters",
+        "C-SPAN"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMG5sc3BxbU1waEpldXRhQjJQNzRvUnRQcFVwbWxJZUZlSTZ5NHJacVB5RU",
+      "omen": {
+        "chaos": 2,
+        "polarization": 5,
+        "economic": 1
+      },
+      "clio": {
+        "precedent": "2025 Alien Enemies Act due-process litigation",
+        "precedent_match": 6,
+        "resistance": 8
+      },
+      "systems": {}
+    },
+    {
+      "id": "E-20261208-06",
+      "date": "2026-12-08",
+      "domain": "foreign",
+      "title": "US sanctions global network moving Iranian oil; Bessent says Iran economy collapsing",
+      "sources": [
+        "AP",
+        "Reuters"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ2tDUEJOclNqdXRucW1PTjdaRFhZaVNqelRzWW1GZXNHOVJhQ1RXQWtKMEdsbmFCeGt",
+      "omen": {
+        "chaos": 3,
+        "polarization": 2,
+        "economic": 3
+      },
+      "clio": {
+        "precedent": "2019 maximum-pressure oil sanctions",
+        "precedent_match": 6,
+        "resistance": 6
+      },
+      "systems": {
+        "S-HORMUZ": 1
+      }
+    },
+    {
+      "id": "E-20261208-07",
+      "date": "2026-12-08",
+      "domain": "foreign",
+      "title": "Afghanistan and Pakistan exchange strikes after Barrick mine attack",
+      "sources": [
+        "Reuters",
+        "AP"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNW",
+      "omen": {
+        "chaos": 5,
+        "polarization": 1,
+        "economic": 2
+      },
+      "clio": {
+        "precedent": "2025 Pakistan-Afghanistan border clashes",
+        "precedent_match": 6,
+        "resistance": 5
+      },
+      "systems": {}
+    },
+    {
+      "id": "E-20261209-01",
+      "date": "2026-12-09",
+      "domain": "foreign",
+      "title": "North Korea fires multiple ballistic missiles toward sea",
+      "sources": [
+        "Reuters"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTk5HNC1yMGlxRXVhS3FnYS13N0RRQTdid1VLZUozNmxzanl1WmRVNjVzRU5iNE5aV2FrXzBmUmI0TVdjdDhFZV",
+      "omen": {
+        "chaos": 3,
+        "polarization": 1,
+        "economic": 1
+      },
+      "clio": {
+        "precedent": "2022 record DPRK missile test year",
+        "precedent_match": 8,
+        "resistance": 7
+      },
+      "systems": {}
+    },
+    {
+      "id": "E-20261208-08",
+      "date": "2026-12-08",
+      "domain": "politics",
+      "title": "Rep. Ocasio-Cortez announces 2028 run for Schumer's New York Senate seat, not president",
+      "sources": [
+        "AP",
+        "Axios",
+        "Politico",
+        "Reuters"
+      ],
+      "url": "https://www.axios.com/2026/12/08/aoc-senate-2028-president",
+      "omen": {
+        "chaos": 1,
+        "polarization": 3,
+        "economic": 1
+      },
+      "clio": {
+        "precedent": "2000 Hillary Clinton NY Senate run",
+        "precedent_match": 4,
+        "resistance": 7
+      },
+      "systems": {}
+    },
+    {
+      "id": "E-20261208-09",
+      "date": "2026-12-08",
+      "domain": "unrest",
+      "title": "NYPD and National Guard boost subway presence after fatal beating of Chinese chef",
+      "sources": [
+        "AP",
+        "PBS NewsHour"
+      ],
+      "url": "https://www.pbs.org/newshour/nation/nypd-and-national-guard-increase-subway-presence-after-fatal-attack-on-chinese-chef",
+      "omen": {
+        "chaos": 4,
+        "polarization": 3,
+        "economic": 1
+      },
+      "clio": {
+        "precedent": "2024 NY subway Guard deployment",
+        "precedent_match": 7,
+        "resistance": 7
+      },
+      "systems": {
+        "S-STREETS": 0
+      }
     }
   ]
 }

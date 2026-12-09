@@ -4,8 +4,8 @@
     "version": "2.0",
     "scope": "United States",
     "created": "2026-10-14",
-    "last_run": "2026-12-07",
-    "run_count": 27,
+    "last_run": "2026-12-09",
+    "run_count": 28,
     "next_id": 86,
     "note": "Single source of truth. Rules live in ORACLE.md. Never rewrite past forecasts. Arithmetic is done by tools/core.py."
   },
@@ -4575,7 +4575,7 @@
       "resolves_on": "2026-12-11",
       "resolution_source": "S&P 500 official close (Yahoo Finance / S&P Dow Jones Indices)",
       "clio": 0.62,
-      "omen": 0.6,
+      "omen": 0.64,
       "adjustment": {
         "value": 0.0,
         "reason": ""
@@ -4583,8 +4583,8 @@
       "market": null,
       "market_source": null,
       "reasoning": {
-        "clio": "Index closed 7,297 on Dec 4; one-week moves exceed 1.5% about 40% of the time and the cushion is 1.4%, with a drift-up base rate.",
-        "omen": "Nvidia -7.8% and chip stocks leading the Dec 4 drop, plus a hike on Dec 9 and CPI Dec 10; VIX ~21.9."
+        "clio": "S&P closed 7257 on Dec 8, 57 pts above the line; 3-day sd ~2% (~145 pts) puts ~65% above.",
+        "omen": "Fed hike day and a chip-led correction add downside; S&P 7257 (Yahoo) and VIX 22.7 are calm enough to keep it above 7,200 more likely than not."
       },
       "status": "open",
       "outcome": null,
@@ -4606,17 +4606,17 @@
         }
       ],
       "sim": null,
-      "oracle": 0.7,
+      "oracle": 0.72,
       "track": {
         "series": "SP500",
         "op": ">",
         "value": 7200,
         "proxy": false
       },
-      "blend": 0.61,
+      "blend": 0.63,
       "track_status": {
-        "date": "2026-12-04",
-        "value": 7297.0698,
+        "date": "2026-12-08",
+        "value": 7257.0801,
         "met": true,
         "proxy": false
       }
@@ -5086,6 +5086,20 @@
       "n_market": 4,
       "brier_sim": 0.0758,
       "n_sim": 5
+    },
+    {
+      "date": "2026-12-09",
+      "resolved_today": 0,
+      "total_resolved": 55,
+      "hits": 41,
+      "misses": 11,
+      "brier_oracle": 0.158,
+      "brier_clio": 0.1867,
+      "brier_omen": 0.1381,
+      "brier_market": 0.0981,
+      "n_market": 4,
+      "brier_sim": 0.0758,
+      "n_sim": 5
     }
   ],
   "config": {
@@ -5366,8 +5380,8 @@
       },
       "linked_oracle": 0.6,
       "projection": null,
-      "trend_per_week": 0.0,
-      "momentum": 1.24
+      "trend_per_week": 0.03,
+      "momentum": 0.97
     },
     {
       "id": "S-FED",
@@ -5553,15 +5567,15 @@
       "tip_probability": 0.618,
       "status": "tipping",
       "sim": {
-        "tip": 0.684,
-        "p10": 7.31,
-        "p50": 7.99,
-        "p90": 8.76
+        "tip": 0.682,
+        "p10": 7.29,
+        "p50": 7.98,
+        "p90": 8.78
       },
       "linked_oracle": 0.17,
       "projection": null,
-      "trend_per_week": 0.54,
-      "momentum": 1.34
+      "trend_per_week": 0.44,
+      "momentum": 1.09
     },
     {
       "id": "S-HORMUZ",
@@ -5672,7 +5686,7 @@
       "linked_oracle": 0.05,
       "projection": null,
       "trend_per_week": 0.95,
-      "momentum": 2.87
+      "momentum": 2.56
     },
     {
       "id": "S-STREETS",
@@ -5732,7 +5746,7 @@
       "linked_oracle": 0.19,
       "projection": null,
       "trend_per_week": null,
-      "momentum": 0.09
+      "momentum": 0.07
     },
     {
       "id": "S-FUNDING",
@@ -5789,14 +5803,14 @@
       "status": "strained",
       "sim": {
         "tip": 0.327,
-        "p10": 4.78,
+        "p10": 4.79,
         "p50": 4.79,
         "p90": 4.84
       },
       "linked_oracle": 0.29,
       "projection": null,
       "trend_per_week": null,
-      "momentum": 0.24
+      "momentum": 0.93
     },
     {
       "id": "S-UKRAINE",
@@ -5859,18 +5873,18 @@
       "status": "holding",
       "sim": {
         "tip": 0.12,
-        "p10": 4.28,
-        "p50": 4.36,
-        "p90": 4.47
+        "p10": 4.27,
+        "p50": 4.38,
+        "p90": 4.48
       },
       "linked_oracle": 0.06,
       "projection": {
         "kind": "crossing",
-        "date": "2027-01-11",
+        "date": "2027-01-13",
         "note": "pressure overtakes friction at the current trend"
       },
       "trend_per_week": 0.68,
-      "momentum": 1.09
+      "momentum": 1.18
     },
     {
       "id": "S-FEDDEC",
@@ -5941,15 +5955,19 @@
       "tip_probability": 0.746,
       "status": "tipping",
       "sim": {
-        "tip": 0.747,
-        "p10": 7.26,
+        "tip": 0.746,
+        "p10": 7.3,
         "p50": 7.3,
-        "p90": 7.35
+        "p90": 7.3
       },
       "linked_oracle": 0.96,
-      "projection": null,
-      "trend_per_week": 0.05,
-      "momentum": -0.71
+      "projection": {
+        "kind": "restabilizing",
+        "date": "2027-01-29",
+        "note": "friction regains the upper hand at the current trend"
+      },
+      "trend_per_week": -0.25,
+      "momentum": -0.62
     },
     {
       "id": "S-OVERSIGHT",
@@ -6016,15 +6034,15 @@
       "tip_probability": 0.5,
       "status": "critical",
       "sim": {
-        "tip": 0.592,
-        "p10": 6.85,
-        "p50": 7.06,
-        "p90": 7.22
+        "tip": 0.587,
+        "p10": 6.84,
+        "p50": 7.02,
+        "p90": 7.17
       },
       "linked_oracle": 0.33,
       "projection": null,
-      "trend_per_week": 0.37,
-      "momentum": 1.53
+      "trend_per_week": 0.34,
+      "momentum": 1.22
     }
   ],
   "catalysts": [
@@ -6828,19 +6846,19 @@
       ],
       "sim_conditional": {
         "Funding lapses": {
-          "share": 0.293,
+          "share": 0.273,
           "systems": {
             "S-UKRAINE": 0.12,
-            "S-GROWTH": 0.712,
-            "S-OVERSIGHT": 0.59
+            "S-GROWTH": 0.713,
+            "S-OVERSIGHT": 0.586
           }
         },
         "Deal or stopgap": {
-          "share": 0.707,
+          "share": 0.727,
           "systems": {
-            "S-UKRAINE": 0.119,
-            "S-GROWTH": 0.673,
-            "S-OVERSIGHT": 0.593
+            "S-UKRAINE": 0.12,
+            "S-GROWTH": 0.671,
+            "S-OVERSIGHT": 0.587
           }
         }
       }
@@ -6983,21 +7001,21 @@
       ],
       "sim_conditional": {
         "Hike": {
-          "share": 0.34,
+          "share": 0.318,
           "systems": {
             "S-FUNDING": 0.327,
             "S-UKRAINE": 0.12,
-            "S-GROWTH": 0.747,
-            "S-OVERSIGHT": 0.59
+            "S-GROWTH": 0.753,
+            "S-OVERSIGHT": 0.586
           }
         },
         "Hold or cut": {
-          "share": 0.66,
+          "share": 0.682,
           "systems": {
             "S-FUNDING": 0.327,
-            "S-UKRAINE": 0.119,
-            "S-GROWTH": 0.652,
-            "S-OVERSIGHT": 0.592
+            "S-UKRAINE": 0.12,
+            "S-GROWTH": 0.649,
+            "S-OVERSIGHT": 0.587
           }
         }
       }
@@ -7121,21 +7139,21 @@
       ],
       "sim_conditional": {
         "Hike": {
-          "share": 0.603,
-          "systems": {
-            "S-FUNDING": 0.328,
-            "S-UKRAINE": 0.12,
-            "S-GROWTH": 0.713,
-            "S-OVERSIGHT": 0.591
-          }
-        },
-        "Hold": {
-          "share": 0.397,
+          "share": 0.592,
           "systems": {
             "S-FUNDING": 0.327,
             "S-UKRAINE": 0.12,
-            "S-GROWTH": 0.641,
-            "S-OVERSIGHT": 0.592
+            "S-GROWTH": 0.716,
+            "S-OVERSIGHT": 0.586
+          }
+        },
+        "Hold": {
+          "share": 0.408,
+          "systems": {
+            "S-FUNDING": 0.327,
+            "S-UKRAINE": 0.12,
+            "S-GROWTH": 0.632,
+            "S-OVERSIGHT": 0.587
           }
         }
       }
@@ -7182,17 +7200,17 @@
       ],
       "sim_conditional": {
         "Jeffries elected Speaker": {
-          "share": 0.928,
+          "share": 0.929,
           "systems": {
-            "S-GROWTH": 0.684,
-            "S-OVERSIGHT": 0.599
+            "S-GROWTH": 0.682,
+            "S-OVERSIGHT": 0.594
           }
         },
         "Speaker vote drags on": {
-          "share": 0.072,
+          "share": 0.071,
           "systems": {
-            "S-GROWTH": 0.694,
-            "S-OVERSIGHT": 0.496
+            "S-GROWTH": 0.679,
+            "S-OVERSIGHT": 0.489
           }
         }
       }
@@ -7308,21 +7326,21 @@
       ],
       "sim_conditional": {
         "Hot (0.3%+ monthly)": {
-          "share": 0.393,
-          "systems": {
-            "S-FUNDING": 0.327,
-            "S-UKRAINE": 0.119,
-            "S-GROWTH": 0.681,
-            "S-OVERSIGHT": 0.593
-          }
-        },
-        "Cooler (under 0.3%)": {
-          "share": 0.607,
+          "share": 0.422,
           "systems": {
             "S-FUNDING": 0.327,
             "S-UKRAINE": 0.12,
-            "S-GROWTH": 0.687,
-            "S-OVERSIGHT": 0.591
+            "S-GROWTH": 0.684,
+            "S-OVERSIGHT": 0.587
+          }
+        },
+        "Cooler (under 0.3%)": {
+          "share": 0.578,
+          "systems": {
+            "S-FUNDING": 0.327,
+            "S-UKRAINE": 0.12,
+            "S-GROWTH": 0.681,
+            "S-OVERSIGHT": 0.586
           }
         }
       }
@@ -8074,39 +8092,9 @@
     ]
   },
   "review": {
-    "date": "2026-12-07",
-    "since": "2026-11-30",
+    "date": "2026-12-09",
+    "since": "2026-12-02",
     "resolved": [
-      {
-        "id": "P-0076",
-        "question": "Will the S&P 500 close above 7,000 on Friday, November 27, 2026?",
-        "outcome": true,
-        "oracle": 0.92,
-        "clio": 0.85,
-        "omen": 0.9,
-        "hit": true,
-        "closer_engine": "OMEN"
-      },
-      {
-        "id": "P-0077",
-        "question": "Will the VIX close above 25 on Friday, November 27, 2026?",
-        "outcome": false,
-        "oracle": 0.66,
-        "clio": 0.55,
-        "omen": 0.6,
-        "hit": false,
-        "closer_engine": "CLIO"
-      },
-      {
-        "id": "P-0078",
-        "question": "Will the ICE Brent front-month contract settle above $90 per barrel on Friday, November 27, 2026?",
-        "outcome": true,
-        "oracle": 0.6,
-        "clio": 0.5,
-        "omen": 0.52,
-        "hit": true,
-        "closer_engine": "OMEN"
-      },
       {
         "id": "P-0079",
         "question": "Will the ICE Brent front-month contract settle above $90 per barrel on Friday, December 4, 2026?",
@@ -8148,8 +8136,8 @@
         "closer_engine": "OMEN"
       }
     ],
-    "clio_wins": 1,
-    "omen_wins": 6,
+    "clio_wins": 0,
+    "omen_wins": 4,
     "big_moves": [
       {
         "id": "P-0061",
@@ -8167,30 +8155,6 @@
       }
     ],
     "weight_changes": [
-      {
-        "date": "2026-11-30",
-        "domain": "economy",
-        "prediction": "P-0076",
-        "clio": 0.485,
-        "omen": 0.515,
-        "change_clio": -0.002
-      },
-      {
-        "date": "2026-11-30",
-        "domain": "economy",
-        "prediction": "P-0077",
-        "clio": 0.492,
-        "omen": 0.508,
-        "change_clio": 0.007
-      },
-      {
-        "date": "2026-11-30",
-        "domain": "economy",
-        "prediction": "P-0078",
-        "clio": 0.49,
-        "omen": 0.51,
-        "change_clio": -0.002
-      },
       {
         "date": "2026-12-04",
         "domain": "politics",
@@ -8236,8 +8200,8 @@
       {
         "id": "P-0083",
         "question": "Will the S&P 500 close above 7,200 on Friday, December 11, 2026?",
-        "date": "2026-12-04",
-        "value": 7297.0698,
+        "date": "2026-12-08",
+        "value": 7257.0801,
         "met": true,
         "proxy": false
       }
@@ -8248,7 +8212,7 @@
     "n": 55,
     "a": 0.3513,
     "b": 1.0677,
-    "fitted_on": "2026-12-07"
+    "fitted_on": "2026-12-09"
   },
   "shock_watch": [
     {
@@ -8485,7 +8449,10 @@
       "date": "2026-11-30",
       "V": 0.558,
       "p": 0.537,
-      "outcome": null
+      "outcome": false,
+      "evidence": [],
+      "resolved_on": "2026-12-09",
+      "brier": 0.2884
     },
     {
       "date": "2026-12-02",
@@ -8504,82 +8471,88 @@
       "V": 0.54,
       "p": 0.458,
       "outcome": null
+    },
+    {
+      "date": "2026-12-09",
+      "V": 0.543,
+      "p": 0.447,
+      "outcome": null
     }
   ],
   "volatility": {
-    "V": 0.54,
+    "V": 0.543,
     "path": "gamma",
-    "O": 3.63,
-    "C": 6.16,
-    "Pm": 1.472,
+    "O": 3.54,
+    "C": 6.37,
+    "Pm": 1.576,
     "w_omen": 0.576,
     "w_clio": 0.424,
     "inertia": 1.0,
-    "n_events": 42,
+    "n_events": 44,
     "calendar_drivers": [
       {
         "id": "C-012",
         "name": "Fed's December interest-rate decision",
-        "add": 0.164
+        "add": 0.2
       },
       {
         "id": "C-014",
         "name": "Fed interest-rate decision (Dec 8-9)",
-        "add": 0.164
+        "add": 0.2
       },
       {
         "id": "C-010",
         "name": "Government funding deadline",
-        "add": 0.101
+        "add": 0.123
       },
       {
         "id": "C-017",
         "name": "November inflation report (date approx.)",
-        "add": 0.037
+        "add": 0.045
       }
     ],
-    "date": "2026-12-07",
+    "date": "2026-12-09",
     "by_domain": {
       "politics": {
-        "V": 0.654,
+        "V": 0.663,
         "path": "beta",
-        "O": 3.33,
-        "C": 6.65,
-        "Pm": 1.107,
-        "n_events": 12
+        "O": 3.5,
+        "C": 6.86,
+        "Pm": 1.131,
+        "n_events": 15
       },
       "economy": {
-        "V": 0.479,
+        "V": 0.495,
         "path": "gamma",
-        "O": 3.55,
-        "C": 6.02,
-        "Pm": 1.365,
-        "n_events": 11
+        "O": 3.57,
+        "C": 6.03,
+        "Pm": 1.445,
+        "n_events": 8
       },
       "unrest": {
-        "V": 0.286,
+        "V": 0.306,
         "path": "alpha",
-        "O": 2.81,
-        "C": 6.85,
+        "O": 3.13,
+        "C": 6.93,
         "Pm": 1.0,
         "n_events": 3
       },
       "foreign": {
-        "V": 0.411,
-        "path": "gamma",
-        "O": 4.02,
-        "C": 5.81,
+        "V": 0.381,
+        "path": "alpha",
+        "O": 3.64,
+        "C": 5.96,
         "Pm": 1.0,
-        "n_events": 16
+        "n_events": 18
       }
     },
     "shock": {
-      "p": 0.458,
-      "a": -3.943,
-      "b": 6.991,
+      "p": 0.447,
+      "a": -3.99,
+      "b": 6.958,
       "fitted": true,
-      "n_resolved": 23,
-      "brier": 0.2534,
+      "n_resolved": 24,
+      "brier": 0.2548,
       "hits": 14
     }
   },
@@ -8907,6 +8880,18 @@
         "unrest": 0.286,
         "foreign": 0.411
       }
+    },
+    {
+      "date": "2026-12-09",
+      "V": 0.543,
+      "path": "gamma",
+      "p_shock": 0.447,
+      "by_domain": {
+        "politics": 0.663,
+        "economy": 0.495,
+        "unrest": 0.306,
+        "foreign": 0.381
+      }
     }
   ],
   "history_scale": {
@@ -8936,7 +8921,7 @@
           "Parliament fights over the anti-Catholic Ecclesiastical Titles Bill",
           "Chartist reform movement fades after 1848"
         ],
-        "mix_similarity": 0.55
+        "mix_similarity": 0.671
       },
       {
         "id": "H-1997",
@@ -8963,7 +8948,7 @@
           "Teamsters strike shuts down UPS deliveries",
           "Clinton signs bipartisan balanced-budget deal"
         ],
-        "mix_similarity": 0.916
+        "mix_similarity": 0.957
       },
       {
         "id": "H-1956",
@@ -8991,7 +8976,7 @@
           "Suez Canal tension after Egypt nationalizes the canal",
           "Economy near full employment with low inflation"
         ],
-        "mix_similarity": 0.932
+        "mix_similarity": 0.98
       },
       {
         "id": "H-2018",
@@ -9018,7 +9003,7 @@
           "Mass protests at the Capitol; hundreds arrested",
           "Trade-war tariffs on China escalate"
         ],
-        "mix_similarity": 0.767
+        "mix_similarity": 0.863
       },
       {
         "id": "H-1974",
@@ -9046,7 +9031,7 @@
           "'Smoking gun' tape released",
           "House committee approves articles of impeachment"
         ],
-        "mix_similarity": 0.914
+        "mix_similarity": 0.968
       },
       {
         "id": "H-2001",
@@ -9074,7 +9059,7 @@
           "All US airspace shut down for days",
           "Terrorist attacks kill nearly 3,000 people"
         ],
-        "mix_similarity": 0.882
+        "mix_similarity": 0.794
       },
       {
         "id": "H-2011",
@@ -9101,7 +9086,7 @@
           "Unemployment stuck at 9.1%",
           "Debt-ceiling deal reached hours before default deadline"
         ],
-        "mix_similarity": 0.955
+        "mix_similarity": 0.917
       },
       {
         "id": "H-1979US",
@@ -9129,7 +9114,7 @@
           "Ted Kennedy launches a primary challenge to the president",
           "Militants seize the US embassy in Tehran and take hostages"
         ],
-        "mix_similarity": 0.932
+        "mix_similarity": 0.875
       },
       {
         "id": "H-2021",
@@ -9157,7 +9142,7 @@
           "Georgia runoffs flip control of the Senate",
           "Recording of pressure call to Georgia's secretary of state released"
         ],
-        "mix_similarity": 0.864
+        "mix_similarity": 0.936
       },
       {
         "id": "H-1962",
@@ -9185,7 +9170,7 @@
           "Kennedy announces naval quarantine of Cuba",
           "Congress and public rally behind the president"
         ],
-        "mix_similarity": 0.88
+        "mix_similarity": 0.825
       },
       {
         "id": "H-1979UK",
@@ -9212,7 +9197,7 @@
           "Inflation back above 9%; government pay caps collapse",
           "'Crisis? What crisis?' headline sums up the prime minister's response"
         ],
-        "mix_similarity": 0.937
+        "mix_similarity": 0.94
       },
       {
         "id": "H-1968",
@@ -9240,7 +9225,7 @@
           "Poor People's Campaign encamped on the National Mall",
           "Cities still scarred by riots after Martin Luther King Jr.'s assassination"
         ],
-        "mix_similarity": 0.934
+        "mix_similarity": 0.979
       },
       {
         "id": "H-2008",
@@ -9267,7 +9252,7 @@
           "House rejects the bailout; stocks plunge 7%",
           "Washington Mutual seized: largest bank failure in US history"
         ],
-        "mix_similarity": 0.937
+        "mix_similarity": 0.877
       },
       {
         "id": "H-2020",
@@ -9295,7 +9280,7 @@
           "US COVID deaths pass 100,000",
           "Fed and Congress pour trillions into the economy"
         ],
-        "mix_similarity": 0.985
+        "mix_similarity": 0.999
       },
       {
         "id": "H-1991",
@@ -9323,7 +9308,7 @@
           "Yeltsin defies the coup; crowds defend parliament",
           "Shortages and rationing across the country"
         ],
-        "mix_similarity": 0.931
+        "mix_similarity": 0.977
       },
       {
         "id": "H-1923",
@@ -9351,7 +9336,7 @@
           "Hitler's Beer Hall Putsch fails in Munich",
           "Separatist revolts in the Rhineland"
         ],
-        "mix_similarity": 0.951
+        "mix_similarity": 0.915
       },
       {
         "id": "H-1933",
@@ -9378,7 +9363,7 @@
           "Unemployment near 25%",
           "Farm foreclosure riots in the Midwest"
         ],
-        "mix_similarity": 0.929
+        "mix_similarity": 0.869
       },
       {
         "id": "H-1789",
@@ -9406,7 +9391,7 @@
           "Royal troops mass around Paris",
           "State bankruptcy looms"
         ],
-        "mix_similarity": 0.972
+        "mix_similarity": 0.978
       },
       {
         "id": "H-49BC",
@@ -9433,7 +9418,7 @@
           "Senate orders Caesar to disband his army",
           "Years of gang warfare in Rome's streets"
         ],
-        "mix_similarity": 0.886
+        "mix_similarity": 0.952
       },
       {
         "id": "H-1861",
@@ -9460,30 +9445,30 @@
           "Banks and trade between North and South collapse",
           "Seven states have seceded; more are about to follow"
         ],
-        "mix_similarity": 0.957
+        "mix_similarity": 0.989
       }
     ],
     "closest_level": [
       "H-2011",
       "H-1979US",
-      "H-2001"
+      "H-2021"
     ],
     "closest_kind": [
-      "H-2011",
-      "H-1979UK",
-      "H-1968"
+      "H-1968",
+      "H-1974",
+      "H-1979UK"
     ],
     "between": [
       "H-2001",
       "H-2011"
     ],
     "today": {
-      "V": 0.54,
+      "V": 0.543,
       "profile": {
-        "chaos": 3.27,
-        "polarization": 2.54,
-        "economic": 2.57,
-        "resistance": 6.16
+        "chaos": 3.14,
+        "polarization": 2.88,
+        "economic": 2.17,
+        "resistance": 6.37
       }
     }
   }
