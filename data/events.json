@@ -4623,6 +4623,252 @@
       "systems": {
         "S-STREETS": 0
       }
+    },
+    {
+      "id": "E-20261209-02",
+      "date": "2026-12-09",
+      "domain": "economy",
+      "title": "Fed raises rates 25bp to 4.00-4.25% (12-0), projects two more hikes in 2027",
+      "sources": [
+        "Federal Reserve",
+        "Kiplinger",
+        "Chase"
+      ],
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
+      "omen": {
+        "chaos": 2,
+        "polarization": 3,
+        "economic": 5
+      },
+      "clio": {
+        "precedent": "2022-23 Fed tightening cycle",
+        "precedent_match": 6,
+        "resistance": 6
+      },
+      "systems": {
+        "S-FEDDEC": 3,
+        "S-GROWTH": 1,
+        "S-INFLATION": -1
+      }
+    },
+    {
+      "id": "E-20261210-01",
+      "date": "2026-12-10",
+      "domain": "economy",
+      "title": "November CPI falls 0.1% m/m as gasoline drops almost 9%; annual rate holds at 3.7%, core 2.9%",
+      "sources": [
+        "BLS",
+        "CNBC",
+        "CBS News",
+        "Axios"
+      ],
+      "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "omen": {
+        "chaos": 1,
+        "polarization": 2,
+        "economic": 4
+      },
+      "clio": {
+        "precedent": "2022 post-peak energy CPI dip",
+        "precedent_match": 5,
+        "resistance": 6
+      },
+      "systems": {
+        "S-INFLATION": -2
+      }
+    },
+    {
+      "id": "E-20261210-02",
+      "date": "2026-12-10",
+      "domain": "economy",
+      "title": "S&P 500 sinks 2.9% and Dow drops about 1,590 points on inflation, Fed hike path and AI fears",
+      "sources": [
+        "AP",
+        "Reuters"
+      ],
+      "url": "https://www.wptf.com/2026/12/10/19866/",
+      "omen": {
+        "chaos": 5,
+        "polarization": 1,
+        "economic": 5
+      },
+      "clio": {
+        "precedent": "2022 inflation-and-rate-hike selloffs",
+        "precedent_match": 6,
+        "resistance": 5
+      },
+      "systems": {
+        "S-GROWTH": 2
+      }
+    },
+    {
+      "id": "E-20261210-03",
+      "date": "2026-12-10",
+      "domain": "foreign",
+      "title": "Knesset approves Eisenkot government 58-50, ending Netanyahu's tenure as Israel's prime minister",
+      "sources": [
+        "AP",
+        "NBC News",
+        "Al Jazeera"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+      "omen": {
+        "chaos": 3,
+        "polarization": 2,
+        "economic": 2
+      },
+      "clio": {
+        "precedent": "2021 Bennett-Lapid coalition replaces Netanyahu",
+        "precedent_match": 8,
+        "resistance": 6
+      },
+      "systems": {
+        "S-HORMUZ": -1
+      }
+    },
+    {
+      "id": "E-20261210-04",
+      "date": "2026-12-10",
+      "domain": "foreign",
+      "title": "House passes Iran war-powers resolution 213-208 (fourth time); oil falls to lowest since August",
+      "sources": [
+        "Reuters",
+        "NBC News"
+      ],
+      "url": "https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html",
+      "omen": {
+        "chaos": 2,
+        "polarization": 5,
+        "economic": 3
+      },
+      "clio": {
+        "precedent": "1973 War Powers Resolution fights; 2019-20 Iran war-powers votes",
+        "precedent_match": 6,
+        "resistance": 7
+      },
+      "systems": {
+        "S-HORMUZ": -1,
+        "S-OVERSIGHT": 1
+      }
+    },
+    {
+      "id": "E-20261210-05",
+      "date": "2026-12-10",
+      "domain": "politics",
+      "title": "House passes stopgap 344-74; Senate drops omnibus and Schumer backs stopgap, shutdown threat fades",
+      "sources": [
+        "The Hill",
+        "ABC News",
+        "Reuters"
+      ],
+      "url": "https://thehill.com/homenews/house/6269240-house-passes-bipartisan-stopgap-measure/",
+      "omen": {
+        "chaos": 1,
+        "polarization": 3,
+        "economic": 2
+      },
+      "clio": {
+        "precedent": "2018-19 pre-holiday stopgap votes; Sept 2025 CR",
+        "precedent_match": 6,
+        "resistance": 8
+      },
+      "systems": {
+        "S-FUNDING": -2
+      }
+    },
+    {
+      "id": "E-20261210-06",
+      "date": "2026-12-10",
+      "domain": "economy",
+      "title": "Cyberattacks hit state unemployment-claims and government payroll systems in multiple states",
+      "sources": [
+        "AP",
+        "PBS NewsHour"
+      ],
+      "url": "https://www.pbs.org/newshour/nation/cyberattacks-hit-unemployment-claims-and-government-payroll-systems-in-multiple-sta",
+      "omen": {
+        "chaos": 3,
+        "polarization": 1,
+        "economic": 3
+      },
+      "clio": {
+        "precedent": "2020 SolarWinds government breach",
+        "precedent_match": 4,
+        "resistance": 6
+      },
+      "systems": {}
+    },
+    {
+      "id": "E-20261210-07",
+      "date": "2026-12-10",
+      "domain": "politics",
+      "title": "Hack of FBI jobs portal exposes personal data of at least 100,000 people, lawmaker says",
+      "sources": [
+        "AP",
+        "Reuters",
+        "PBS NewsHour"
+      ],
+      "url": "https://www.pbs.org/newshour/politics",
+      "omen": {
+        "chaos": 2,
+        "polarization": 2,
+        "economic": 2
+      },
+      "clio": {
+        "precedent": "2015 OPM data breach",
+        "precedent_match": 6,
+        "resistance": 5
+      },
+      "systems": {}
+    },
+    {
+      "id": "E-20261210-08",
+      "date": "2026-12-10",
+      "domain": "foreign",
+      "title": "Putin says conquest of east Ukraine 'inevitable' at year-end call-in; Ukraine strike on Taganrog kills 14",
+      "sources": [
+        "BBC",
+        "Reuters",
+        "AP"
+      ],
+      "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo",
+      "omen": {
+        "chaos": 4,
+        "polarization": 1,
+        "economic": 2
+      },
+      "clio": {
+        "precedent": "2022-25 Russia-Ukraine war rhetoric cycles",
+        "precedent_match": 7,
+        "resistance": 8
+      },
+      "systems": {
+        "S-UKRAINE": 1
+      }
+    },
+    {
+      "id": "E-20261210-09",
+      "date": "2026-12-10",
+      "domain": "economy",
+      "title": "Trump says US and China will extend trade truce due to expire Jan. 10 ahead of meeting Xi",
+      "sources": [
+        "AP",
+        "Reuters"
+      ],
+      "url": "https://www.reuters.com/world/china/",
+      "omen": {
+        "chaos": 1,
+        "polarization": 2,
+        "economic": 3
+      },
+      "clio": {
+        "precedent": "2025 US-China tariff truce extensions",
+        "precedent_match": 8,
+        "resistance": 7
+      },
+      "systems": {
+        "S-GROWTH": -1
+      }
     }
   ]
 }
