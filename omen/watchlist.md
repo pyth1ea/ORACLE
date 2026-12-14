@@ -3,7 +3,7 @@
 Live list of disruptions OMEN is tracking. Each run: update severity, add new items, close dead ones.
 Severity: 🔴 high · 🟠 elevated · 🟡 watch · ⚪ closed. Direction: ↑ worsening · ↓ easing · → steady.
 
-_Last updated: 2026-12-07 (Nov payrolls -6k, Riyadh tower and UAE tanker attacks, Nov CPI seen flat, Dec hike ~96%)_
+_Last updated: 2026-12-14 (shutdown averted, Brent $84.77 four-month low, Hormuz mine claims, Houthi-Saudi escalation, Jan hike ~71%)_
 
 ---
 

@@ -4869,6 +4869,219 @@
       "systems": {
         "S-GROWTH": -1
       }
+    },
+    {
+      "id": "E-20261211-01",
+      "date": "2026-12-11",
+      "domain": "politics",
+      "title": "Senate passes stopgap funding bill 82-14, averting a shutdown",
+      "sources": [
+        "NPR",
+        "Al Jazeera",
+        "Government Executive"
+      ],
+      "url": "https://www.ijpr.org/npr-news/2026-12-11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown",
+      "omen": {
+        "chaos": 1,
+        "polarization": 3,
+        "economic": 2
+      },
+      "clio": {
+        "precedent": "2025 Nov end of the record shutdown via a continuing resolution",
+        "precedent_match": 6,
+        "resistance": 9
+      },
+      "systems": {
+        "S-FUNDING": -3
+      }
+    },
+    {
+      "id": "E-20261211-02",
+      "date": "2026-12-11",
+      "domain": "economy",
+      "title": "Brent falls 6% to $84.77, lowest settle since August, on Iran war-powers vote and Israeli leadership change",
+      "sources": [
+        "Reuters",
+        "MLQ"
+      ],
+      "url": "https://mlq.ai/news/oil-drops-over-2-as-us-house-iran-vote-and-israels-new-government-ease-supply-fears/",
+      "omen": {
+        "chaos": 2,
+        "polarization": 1,
+        "economic": 5
+      },
+      "clio": {
+        "precedent": "1991 Jan oil collapse when Desert Storm began",
+        "precedent_match": 3,
+        "resistance": 6
+      },
+      "systems": {
+        "S-INFLATION": -1,
+        "S-HORMUZ": -1
+      }
+    },
+    {
+      "id": "E-20261213-01",
+      "date": "2026-12-13",
+      "domain": "foreign",
+      "title": "Iran says tankers hit mines in Hormuz despite US air cover; CENTCOM disputes the claim",
+      "sources": [
+        "CNBC",
+        "Gulf News"
+      ],
+      "url": "https://www.cnbc.com/amp/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+      "omen": {
+        "chaos": 5,
+        "polarization": 3,
+        "economic": 4
+      },
+      "clio": {
+        "precedent": "1987-88 Tanker War mine strikes",
+        "precedent_match": 7,
+        "resistance": 5
+      },
+      "systems": {
+        "S-HORMUZ": 1
+      }
+    },
+    {
+      "id": "E-20261213-02",
+      "date": "2026-12-13",
+      "domain": "foreign",
+      "title": "Houthis claim strikes on Saudi pumping station and Jeddah port; Saudi airstrikes in Yemen",
+      "sources": [
+        "Reuters",
+        "US News"
+      ],
+      "url": "https://www.usnews.com/news/world/articles/2026-12-13/houthis-say-saudi-strike-killed-6-children-and-other-mideast-news",
+      "omen": {
+        "chaos": 5,
+        "polarization": 2,
+        "economic": 4
+      },
+      "clio": {
+        "precedent": "2019 Abqaiq-Khurais attack on Saudi oil",
+        "precedent_match": 5,
+        "resistance": 5
+      },
+      "systems": {
+        "S-HORMUZ": 1
+      }
+    },
+    {
+      "id": "E-20261213-03",
+      "date": "2026-12-13",
+      "domain": "foreign",
+      "title": "Saudi defense minister presses Trump in Miami to de-escalate with Iran; Trump weighs Iran strikes (Axios)",
+      "sources": [
+        "Axios",
+        "Fox News",
+        "Reuters"
+      ],
+      "url": "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran",
+      "omen": {
+        "chaos": 2,
+        "polarization": 3,
+        "economic": 3
+      },
+      "clio": {
+        "precedent": "1988 Operation Praying Mantis and later Gulf diplomacy",
+        "precedent_match": 4,
+        "resistance": 6
+      },
+      "systems": {}
+    },
+    {
+      "id": "E-20261213-04",
+      "date": "2026-12-13",
+      "domain": "politics",
+      "title": "Judge blocks Trump administration closing and redoing DC's East Potomac golf park",
+      "sources": [
+        "AP",
+        "PBS NewsHour",
+        "Fox News"
+      ],
+      "url": "https://www.pbs.org/newshour/politics/judge-blocks-trumps-golf-course-redo-in-latest-setback-for-the-presidents-d",
+      "omen": {
+        "chaos": 1,
+        "polarization": 4,
+        "economic": 1
+      },
+      "clio": {
+        "precedent": "2025 injunctions against White House ballroom/East Wing construction",
+        "precedent_match": 5,
+        "resistance": 8
+      },
+      "systems": {}
+    },
+    {
+      "id": "E-20261213-05",
+      "date": "2026-12-13",
+      "domain": "politics",
+      "title": "Reuters: White House plans to run out the clock on House Democratic investigations",
+      "sources": [
+        "Reuters"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTFFLQndIZW5taTdOVkRxSGR1SEhvVDAwLVdTSlRzLVBCMHJJNjc1cWFSemFxdTA3Yl9TZHBhM19mRG5",
+      "omen": {
+        "chaos": 1,
+        "polarization": 5,
+        "economic": 1
+      },
+      "clio": {
+        "precedent": "2019 Trump blanket resistance to House subpoenas",
+        "precedent_match": 8,
+        "resistance": 7
+      },
+      "systems": {
+        "S-OVERSIGHT": -1
+      }
+    },
+    {
+      "id": "E-20261213-06",
+      "date": "2026-12-13",
+      "domain": "foreign",
+      "title": "UK says Russia was behind June cyberattack on UK energy sector; UK intelligence expects Russian escalation in Ukraine",
+      "sources": [
+        "AP",
+        "Reuters"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ29KTEJ0VVRGM3FySUdGTWczYzZaN1UwVjdUYUl3Z3RCNk1HLVR1ZzBkZ3JmdWlPMGhfNzJYLW",
+      "omen": {
+        "chaos": 3,
+        "polarization": 2,
+        "economic": 2
+      },
+      "clio": {
+        "precedent": "2017 NotPetya attribution",
+        "precedent_match": 4,
+        "resistance": 6
+      },
+      "systems": {
+        "S-UKRAINE": 1
+      }
+    },
+    {
+      "id": "E-20261213-07",
+      "date": "2026-12-13",
+      "domain": "politics",
+      "title": "Republicans win last two House seats in Louisiana runoffs, completing the midterm count",
+      "sources": [
+        "BBC",
+        "PBS NewsHour"
+      ],
+      "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+      "omen": {
+        "chaos": 1,
+        "polarization": 3,
+        "economic": 1
+      },
+      "clio": {
+        "precedent": "2022 Georgia Senate runoff",
+        "precedent_match": 4,
+        "resistance": 9
+      },
+      "systems": {}
     }
   ]
 }
