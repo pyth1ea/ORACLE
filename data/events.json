@@ -5082,6 +5082,221 @@
         "resistance": 9
       },
       "systems": {}
+    },
+    {
+      "id": "E-20261214-01",
+      "date": "2026-12-14",
+      "domain": "foreign",
+      "title": "Iran says it struck a US drone center at Kuwait's Ali Al Salem base after a US strike on Hengam Island; CENTCOM disputes damage",
+      "sources": [
+        "Al Jazeera",
+        "Stripes",
+        "ANI"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again",
+      "omen": {
+        "chaos": 5,
+        "polarization": 2,
+        "economic": 3
+      },
+      "clio": {
+        "precedent": "1987-88 Tanker War",
+        "precedent_match": 5,
+        "resistance": 5
+      },
+      "systems": {
+        "S-HORMUZ": 2
+      }
+    },
+    {
+      "id": "E-20261215-01",
+      "date": "2026-12-15",
+      "domain": "foreign",
+      "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh",
+      "sources": [
+        "AP",
+        "Reuters"
+      ],
+      "url": "https://news.google.com/rss/search?q=Saudi+intercepts+Houthi+Riyadh",
+      "omen": {
+        "chaos": 4,
+        "polarization": 1,
+        "economic": 3
+      },
+      "clio": {
+        "precedent": "2019 Abqaiq attack",
+        "precedent_match": 4,
+        "resistance": 5
+      },
+      "systems": {
+        "S-HORMUZ": 1
+      }
+    },
+    {
+      "id": "E-20261215-02",
+      "date": "2026-12-15",
+      "domain": "economy",
+      "title": "Core producer prices +0.4% (0.2% expected) as headline falls 0.1%; NY Fed's Williams says more hikes needed; S&P 500 -1.3% to 6,893, lowest since April",
+      "sources": [
+        "BLS",
+        "Yahoo Finance",
+        "Investing.com"
+      ],
+      "url": "https://www.babypips.com/news/headline-us-ppi-november-2026-core-rises-headline-falls",
+      "omen": {
+        "chaos": 3,
+        "polarization": 1,
+        "economic": 5
+      },
+      "clio": {
+        "precedent": "2022 hot-PPI selloffs during Fed tightening",
+        "precedent_match": 6,
+        "resistance": 6
+      },
+      "systems": {
+        "S-INFLATION": 1,
+        "S-GROWTH": 1
+      }
+    },
+    {
+      "id": "E-20261215-03",
+      "date": "2026-12-15",
+      "domain": "politics",
+      "title": "Grand jury declines to indict James Comey in classified-leak case, prosecutor tells judge",
+      "sources": [
+        "AP",
+        "PBS NewsHour",
+        "The Hill"
+      ],
+      "url": "https://www.pbs.org/newshour/politics/grand-jury-refused-to-indict-comey-in-classified-leak-case-prosecutor-says",
+      "omen": {
+        "chaos": 1,
+        "polarization": 5,
+        "economic": 1
+      },
+      "clio": {
+        "precedent": "2025 grand juries rejecting Trump-era indictments",
+        "precedent_match": 6,
+        "resistance": 8
+      },
+      "systems": {}
+    },
+    {
+      "id": "E-20261215-04",
+      "date": "2026-12-15",
+      "domain": "unrest",
+      "title": "Minnesota prosecutor charges federal immigration officer with murder in the January shooting death of Alex Pretti",
+      "sources": [
+        "AP",
+        "BBC",
+        "NPR",
+        "PBS NewsHour"
+      ],
+      "url": "https://www.pbs.org/newshour/nation/immigration-officer-charged-with-murder-in-shooting-death-of-alex-pretti",
+      "omen": {
+        "chaos": 3,
+        "polarization": 6,
+        "economic": 1
+      },
+      "clio": {
+        "precedent": "2020 state charges in police killings",
+        "precedent_match": 4,
+        "resistance": 6
+      },
+      "systems": {}
+    },
+    {
+      "id": "E-20261215-05",
+      "date": "2026-12-15",
+      "domain": "politics",
+      "title": "House GOP rebels sink the rule vote on the defense bill (NDAA) for a second time",
+      "sources": [
+        "Axios"
+      ],
+      "url": "https://www.axios.com/2026/12/15/mike-johnson-ndaa-failed-rule-vote-gop-revolt",
+      "omen": {
+        "chaos": 2,
+        "polarization": 4,
+        "economic": 1
+      },
+      "clio": {
+        "precedent": "2023 House Speaker/rule-vote revolts",
+        "precedent_match": 5,
+        "resistance": 7
+      },
+      "systems": {}
+    },
+    {
+      "id": "E-20261216-01",
+      "date": "2026-12-16",
+      "domain": "politics",
+      "title": "Trump faces Dec 16-17 deadline on Epstein Files Transparency Act II; Oversight Democrats unveil plan to force more releases",
+      "sources": [
+        "The Hill",
+        "Axios"
+      ],
+      "url": "https://thehill.com/homenews/administration/6283153-trump-epstein-files-act-deadline/",
+      "omen": {
+        "chaos": 1,
+        "polarization": 5,
+        "economic": 1
+      },
+      "clio": {
+        "precedent": "2025 Epstein Files Transparency Act",
+        "precedent_match": 8,
+        "resistance": 6
+      },
+      "systems": {
+        "S-OVERSIGHT": 1
+      }
+    },
+    {
+      "id": "E-20261216-02",
+      "date": "2026-12-16",
+      "domain": "politics",
+      "title": "Lutnick to face Senate Banking over Nvidia chip exports to China; Raimondo says he 'unwound' safeguards",
+      "sources": [
+        "BBC",
+        "PBS NewsHour"
+      ],
+      "url": "https://www.pbs.org/newshour/show/gina-raimondo-says-lutnick-unwound-safeguards-against-ai-chip-exports-to-china",
+      "omen": {
+        "chaos": 2,
+        "polarization": 5,
+        "economic": 2
+      },
+      "clio": {
+        "precedent": "2018 ZTE export-ban fight",
+        "precedent_match": 4,
+        "resistance": 6
+      },
+      "systems": {
+        "S-OVERSIGHT": 1
+      }
+    },
+    {
+      "id": "E-20261216-03",
+      "date": "2026-12-16",
+      "domain": "foreign",
+      "title": "Russia and Ukraine begin largest prisoner swap of the war (500 each) as a Russian missile attack kills seven in Kyiv",
+      "sources": [
+        "AP",
+        "BBC",
+        "Reuters",
+        "NPR"
+      ],
+      "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-say-theyve-exchanged-500-prisoners-of-war-from-each-side",
+      "omen": {
+        "chaos": 4,
+        "polarization": 1,
+        "economic": 1
+      },
+      "clio": {
+        "precedent": "Every truce since 2022 lapsed; prior swaps changed nothing",
+        "precedent_match": 6,
+        "resistance": 8
+      },
+      "systems": {}
     }
   ]
 }

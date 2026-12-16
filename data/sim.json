@@ -1,205 +1,223 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "runs": 1000,
-  "events_per_day": 3.2,
-  "event_pool": 96,
+  "events_per_day": 3.35,
+  "event_pool": 104,
   "horizon_days": 200,
   "replayed_events": 9,
   "systems": {
     "S-GROWTH": {
-      "tip": 0.745,
+      "tip": 0.78,
       "eval_date": "2027-04-30",
-      "p10": 7.99,
-      "p50": 8.55,
-      "p90": 8.96
+      "p10": 8.32,
+      "p50": 8.87,
+      "p90": 9.27
     },
     "S-UKRAINE": {
-      "tip": 0.14,
+      "tip": 0.139,
       "eval_date": "2026-12-31",
       "p10": 4.57,
-      "p50": 4.67,
-      "p90": 4.77
+      "p50": 4.66,
+      "p90": 4.76
     },
     "S-OVERSIGHT": {
-      "tip": 0.556,
-      "eval_date": "2027-07-02",
-      "p10": 6.86,
-      "p50": 7.05,
-      "p90": 7.42
+      "tip": 0.595,
+      "eval_date": "2027-07-04",
+      "p10": 7.08,
+      "p50": 7.29,
+      "p90": 7.68
     }
   },
   "predictions": {
-    "P-0024": 0.745,
-    "P-0022": 0.14,
-    "P-0049": 0.556
+    "P-0024": 0.78,
+    "P-0022": 0.139,
+    "P-0049": 0.595
   },
   "catalysts": {
     "C-015": {
       "Jeffries elected Speaker": {
-        "share": 0.93,
+        "share": 0.935,
         "systems": {
-          "S-GROWTH": 0.745,
-          "S-OVERSIGHT": 0.563
+          "S-GROWTH": 0.781,
+          "S-OVERSIGHT": 0.601
         }
       },
       "Speaker vote drags on": {
-        "share": 0.07,
+        "share": 0.065,
         "systems": {
-          "S-GROWTH": 0.738,
-          "S-OVERSIGHT": 0.461
+          "S-GROWTH": 0.77,
+          "S-OVERSIGHT": 0.507
         }
       }
     },
     "C-021": {
       "Cool (core 0.2% or less)": {
-        "share": 0.501,
+        "share": 0.49,
         "systems": {
-          "S-GROWTH": 0.734,
-          "S-OVERSIGHT": 0.555
+          "S-GROWTH": 0.771,
+          "S-OVERSIGHT": 0.593
         }
       },
       "Hot (core 0.3% or more)": {
-        "share": 0.499,
+        "share": 0.51,
         "systems": {
-          "S-GROWTH": 0.756,
-          "S-OVERSIGHT": 0.557
+          "S-GROWTH": 0.789,
+          "S-OVERSIGHT": 0.596
         }
       }
     },
     "C-022": {
       "Hike 25 bp": {
-        "share": 0.693,
+        "share": 0.666,
         "systems": {
-          "S-GROWTH": 0.767,
-          "S-OVERSIGHT": 0.556
+          "S-GROWTH": 0.801,
+          "S-OVERSIGHT": 0.596
         }
       },
       "Hold": {
-        "share": 0.307,
+        "share": 0.334,
         "systems": {
-          "S-GROWTH": 0.696,
-          "S-OVERSIGHT": 0.556
+          "S-GROWTH": 0.739,
+          "S-OVERSIGHT": 0.592
         }
       }
     },
     "C-023": {
       "Another stopgap or full-year deal": {
-        "share": 0.818,
+        "share": 0.794,
         "systems": {
-          "S-GROWTH": 0.738,
-          "S-OVERSIGHT": 0.543
+          "S-GROWTH": 0.774,
+          "S-OVERSIGHT": 0.58
         }
       },
       "Lapse in funding": {
-        "share": 0.182,
+        "share": 0.206,
         "systems": {
-          "S-GROWTH": 0.774,
-          "S-OVERSIGHT": 0.615
+          "S-GROWTH": 0.803,
+          "S-OVERSIGHT": 0.65
+        }
+      }
+    },
+    "C-024": {
+      "Becomes law": {
+        "share": 0.858,
+        "systems": {
+          "S-UKRAINE": 0.139,
+          "S-GROWTH": 0.78,
+          "S-OVERSIGHT": 0.588
+        }
+      },
+      "Veto or pocket veto": {
+        "share": 0.142,
+        "systems": {
+          "S-UKRAINE": 0.14,
+          "S-GROWTH": 0.779,
+          "S-OVERSIGHT": 0.632
         }
       }
     }
   },
   "agents_now": {
     "A-SWING": {
-      "A": 39.5,
-      "M": 38.3,
-      "T": 43.5
+      "A": 38.9,
+      "M": 38.0,
+      "T": 43.6
     },
     "A-DBASE": {
-      "A": 50.2,
-      "M": 51.2,
-      "T": 38.0
+      "A": 50.3,
+      "M": 50.9,
+      "T": 38.1
     },
     "A-RBASE": {
-      "A": 40.2,
-      "M": 42.7,
+      "A": 40.4,
+      "M": 42.6,
       "T": 44.9
     },
     "A-DLEAD": {
-      "A": 41.2,
-      "M": 44.6,
-      "T": 53.9
+      "A": 41.1,
+      "M": 44.4,
+      "T": 54.0
     },
     "A-RLEAD": {
-      "A": 35.1,
-      "M": 40.8,
+      "A": 35.0,
+      "M": 40.6,
       "T": 54.3
     },
     "A-PROTEST": {
       "A": 55.4,
-      "M": 54.5,
-      "T": 28.2
+      "M": 54.2,
+      "T": 28.3
     },
     "A-HARD": {
-      "A": 46.0,
-      "M": 46.7,
+      "A": 46.1,
+      "M": 46.5,
       "T": 29.0
     },
     "A-BIZ": {
-      "A": 28.4,
-      "M": 31.7,
-      "T": 58.2
+      "A": 27.6,
+      "M": 31.3,
+      "T": 58.3
     },
     "A-FED": {
-      "A": 31.2,
-      "M": 34.4,
+      "A": 31.1,
+      "M": 34.3,
       "T": 73.3
     },
     "A-COURTS": {
-      "A": 30.5,
+      "A": 30.8,
       "M": 32.9,
-      "T": 68.3
+      "T": 68.2
     },
     "A-IRAN": {
-      "A": 61.8,
-      "M": 60.0,
+      "A": 61.6,
+      "M": 59.8,
       "T": 8.1
     }
   },
   "agents_day30": {
     "A-SWING": {
-      "A": 40.5,
-      "M": 38.3
+      "A": 40.1,
+      "M": 38.0
     },
     "A-DBASE": {
       "A": 51.1,
       "M": 50.8
     },
     "A-RBASE": {
-      "A": 41.5,
-      "M": 43.1
+      "A": 41.6,
+      "M": 43.2
     },
     "A-DLEAD": {
-      "A": 41.9,
-      "M": 44.5
+      "A": 41.8,
+      "M": 44.4
     },
     "A-RLEAD": {
-      "A": 36.3,
-      "M": 41.0
+      "A": 36.2,
+      "M": 40.9
     },
     "A-PROTEST": {
-      "A": 56.8,
-      "M": 54.3
+      "A": 56.6,
+      "M": 54.2
     },
     "A-HARD": {
-      "A": 47.5,
+      "A": 47.4,
       "M": 46.9
     },
     "A-BIZ": {
-      "A": 29.8,
-      "M": 31.7
+      "A": 29.3,
+      "M": 31.4
     },
     "A-FED": {
-      "A": 30.8,
+      "A": 30.9,
       "M": 33.7
     },
     "A-COURTS": {
-      "A": 30.4,
-      "M": 32.3
+      "A": 30.6,
+      "M": 32.5
     },
     "A-IRAN": {
       "A": 62.0,
-      "M": 59.6
+      "M": 59.5
     }
   }
 }
