@@ -5297,6 +5297,176 @@
         "resistance": 8
       },
       "systems": {}
+    },
+    {
+      "id": "E-20261217-01",
+      "date": "2026-12-17",
+      "domain": "politics",
+      "title": "Congress overrides Trump's veto of Epstein Files Transparency Act II: House 415-5, Senate 98-1",
+      "sources": [
+        "NBC News",
+        "ABC News",
+        "Axios",
+        "The Hill"
+      ],
+      "url": "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress",
+      "omen": {
+        "chaos": 2,
+        "polarization": 6,
+        "economic": 1
+      },
+      "clio": {
+        "precedent": "2021 NDAA veto override (Trump's only prior override)",
+        "precedent_match": 6,
+        "resistance": 4
+      },
+      "systems": {
+        "S-OVERSIGHT": 1
+      }
+    },
+    {
+      "id": "E-20261217-02",
+      "date": "2026-12-17",
+      "domain": "economy",
+      "title": "S&P 500 jumps 3.19% to 7,196.60, Nasdaq +4.14%, Nvidia +11.75% as chip stocks rebound",
+      "sources": [
+        "Yahoo Finance",
+        "Reuters",
+        "portfolio-terminal"
+      ],
+      "url": "https://mlq.ai/news/dow-jumps-1057-points-as-nvidia-gains-12-and-sp-500-adds-32/",
+      "omen": {
+        "chaos": 5,
+        "polarization": 1,
+        "economic": 4
+      },
+      "clio": {
+        "precedent": "2025 April tariff-pause rally",
+        "precedent_match": 3,
+        "resistance": 6
+      },
+      "systems": {
+        "S-GROWTH": -1
+      }
+    },
+    {
+      "id": "E-20261217-03",
+      "date": "2026-12-17",
+      "domain": "foreign",
+      "title": "Iran hits at least eight oil tankers in one day, the most since the war began; Brent +4% to $89.66",
+      "sources": [
+        "Reuters",
+        "CNBC"
+      ],
+      "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+      "omen": {
+        "chaos": 6,
+        "polarization": 1,
+        "economic": 5
+      },
+      "clio": {
+        "precedent": "1987-88 Tanker War",
+        "precedent_match": 6,
+        "resistance": 4
+      },
+      "systems": {
+        "S-HORMUZ": 1,
+        "S-INFLATION": 1
+      }
+    },
+    {
+      "id": "E-20261217-04",
+      "date": "2026-12-17",
+      "domain": "politics",
+      "title": "Lutnick's Senate Banking hearing: bipartisan anger over Nvidia chips reaching China; Senate panel threatens to compel Nvidia board",
+      "sources": [
+        "Axios",
+        "PBS NewsHour",
+        "The Hill",
+        "Reuters"
+      ],
+      "url": "https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick",
+      "omen": {
+        "chaos": 2,
+        "polarization": 4,
+        "economic": 2
+      },
+      "clio": {
+        "precedent": "2018 ZTE export-control backlash in Congress",
+        "precedent_match": 4,
+        "resistance": 5
+      },
+      "systems": {
+        "S-OVERSIGHT": 1
+      }
+    },
+    {
+      "id": "E-20261217-05",
+      "date": "2026-12-17",
+      "domain": "economy",
+      "title": "ECB raises rates a quarter point as Iran-war energy costs lift inflation",
+      "sources": [
+        "AP"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT1F4VnZfU0pCOUJNcnMxb2NmY0x2MkliZzdsSWEyajdDNlJ2NnZPdEpRbEd0Q01Dazdf",
+      "omen": {
+        "chaos": 2,
+        "polarization": 1,
+        "economic": 4
+      },
+      "clio": {
+        "precedent": "2022 ECB hiking cycle",
+        "precedent_match": 5,
+        "resistance": 6
+      },
+      "systems": {
+        "S-INFLATION": 1
+      }
+    },
+    {
+      "id": "E-20261217-06",
+      "date": "2026-12-17",
+      "domain": "foreign",
+      "title": "Ukraine hits the Kerch Bridge again; Putin vows to meet war goals and modernize the military",
+      "sources": [
+        "AP",
+        "BBC"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGZaZXM2YmlwaVQzMFdqQktneHZzM1JXVEtzMTVHd1dQNm04cHFVcExDc3NHMVlieXJXeTZibTl4RWx",
+      "omen": {
+        "chaos": 4,
+        "polarization": 1,
+        "economic": 1
+      },
+      "clio": {
+        "precedent": "2022 first Kerch Bridge attack",
+        "precedent_match": 6,
+        "resistance": 7
+      },
+      "systems": {
+        "S-UKRAINE": 1
+      }
+    },
+    {
+      "id": "E-20261218-01",
+      "date": "2026-12-18",
+      "domain": "economy",
+      "title": "Trump says he is 'disappointed so far' with Fed Chair Warsh, suggests cuts could help pay down debt",
+      "sources": [
+        "Reuters"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV05rQzZqcjlTQXVYYklZdXNwTlhZZ3FsS0NjVmllNjZYSDloQ09xeXQ0S2J0aFdlM2wydWR2LURv",
+      "omen": {
+        "chaos": 1,
+        "polarization": 4,
+        "economic": 3
+      },
+      "clio": {
+        "precedent": "2018-19 Trump attacks on Powell",
+        "precedent_match": 7,
+        "resistance": 7
+      },
+      "systems": {}
     }
   ]
 }

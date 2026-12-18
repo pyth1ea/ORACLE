@@ -3,7 +3,7 @@
 Live list of disruptions OMEN is tracking. Each run: update severity, add new items, close dead ones.
 Severity: 🔴 high · 🟠 elevated · 🟡 watch · ⚪ closed. Direction: ↑ worsening · ↓ easing · → steady.
 
-_Last updated: 2026-12-16 (S&P 6,893 lowest since April, hot core PPI, Jan hike ~82%, Iran-Kuwait exchange, Brent ~$83)_
+_Last updated: 2026-12-18 (Epstein veto overridden, S&P +3.2% to 7,197, Iran hit 8 tankers, Brent $89.66)_
 
 ---
 
